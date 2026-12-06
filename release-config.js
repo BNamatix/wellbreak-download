@@ -2,6 +2,6 @@
 window.WELLBREAK_RELEASE = {
   owner: "BNamatix",
   repo: "wellbreak-download",
-  version: "4.3.0",
+  version: "4.3.1",
   asset: "WellBreak_Setup.exe"
 };
